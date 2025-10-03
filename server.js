@@ -3,7 +3,7 @@ const express = require("express");
 const app = express();
 
 //Define o número da porta onde o servidor vai escutar requisições
-const PORT = 8083;
+const PORT = 8081;
 
 // Inicia o servidor, que fica "escutando" na porta definida
 // SEMPRE a última linha do código
